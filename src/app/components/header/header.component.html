@@ -1,0 +1,16 @@
+    <header class="header">
+    <img src="assets/logo.png" alt="SEMAAE" class="logo">
+    <button class="burger" (click)="toggleMenu()">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav [class.open]="menuOpen">
+        <ul>
+        <li><a href="#inicio" (click)="closeMenu()">Inicio</a></li>
+        <li><a href="#mantenimiento" (click)="closeMenu()">Mantenimiento</a></li>
+        <li><a href="#energia" (click)="closeMenu()">Ahorro de Energía</a></li>
+        <li><a href="#agua" (click)="closeMenu()">Agua</a></li>
+        <li><a href="#contacto" (click)="closeMenu()">Contacto</a></li>
+        </ul>
+    </nav>
+    </header>

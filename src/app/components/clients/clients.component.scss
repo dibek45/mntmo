@@ -1,0 +1,56 @@
+.clients {
+  background: #ffffff;
+  text-align: center;
+  padding: 60px 20px;
+
+  h2 {
+    color: #1976d2;
+    font-weight: 800;
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+
+  &__intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444;
+  }
+
+  &__grid {
+    display: grid;
+    gap: 30px;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  &__card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      max-width: 140px;
+      object-fit: contain;
+      filter: grayscale(100%);
+      transition: filter 0.3s ease;
+
+      &:hover {
+        filter: grayscale(0%);
+      }
+    }
+  }
+}

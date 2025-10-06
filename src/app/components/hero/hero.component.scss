@@ -1,0 +1,17 @@
+.hero {
+background: url('/assets/banner.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+
+  .btn-call {
+    display: inline-block;
+background: linear-gradient(135deg, #BFA232, #D4B44A);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+}
